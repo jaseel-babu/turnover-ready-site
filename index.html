@@ -16,8 +16,12 @@
 <script>
   /* Paste the three Dodo checkout links here when they exist. Nothing else to change. */
   window.CHECKOUT_LINKS = { lite:"", core:"", pro:"" };
+  /* Monitoring: anonymous cookie-free events to Cloudflare Worker (monitoring-dashboard.md). */
+  window.TURNOVA_ANALYTICS = { endpoint: "https://turnova-analytics.jaseelbabumancheri.workers.dev/collect", debug: false };
 </script>
-  <script type="module" crossorigin src="./assets/index-BVqADMHX.js"></script>
+<!-- Cloudflare Web Analytics: replace TOKEN after enabling in Cloudflare dashboard, then uncomment.
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"TOKEN"}'></script> -->
+  <script type="module" crossorigin src="./assets/index-C25A0iMv.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-FL478HoZ.css">
 </head>
 <body>
